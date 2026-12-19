@@ -1,0 +1,13 @@
+Copyright (c) 2026 Aster Software. All rights reserved.
+
+VesperDraw is proprietary software. The installers and files in this repository are provided
+only to invited testers, for evaluating pre-release versions of VesperDraw.
+
+You may install and run them for that purpose. You may not redistribute, sell, sublicense,
+modify, decompile or reverse engineer them, or use them to build a competing product, except
+where the law expressly allows it.
+
+Pre-release versions are provided "as is", without warranty of any kind. In no event shall the
+copyright holder be liable for any claim, damages or other liability arising from their use.
+
+These terms may be replaced by an end-user licence agreement in a later version.
