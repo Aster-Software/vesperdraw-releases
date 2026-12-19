@@ -30,4 +30,4 @@ Please include:
 
 ## Uninstalling
 
-Use **Settings > Apps > Installed apps > VesperDraw > Uninstall**. Your projects stay in `Documents\VesperDraw`, the AI server and its models in `%USERPROFILE%\.vesper-draw`, and the settings, logs and recent projects list in `%APPDATA%\@draw\client`; delete those folders too to remove everything.
+Use **Settings > Apps > Installed apps > VesperDraw > Uninstall**. Your projects stay in `Documents\VesperDraw`, the AI server and its models in `%USERPROFILE%\.vesper-draw`, and the settings, logs and recent projects list in `%APPDATA%\VesperDraw`; delete those folders too to remove everything.
