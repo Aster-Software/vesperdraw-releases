@@ -6,7 +6,7 @@ Pre-release builds of VesperDraw for invited testers. This repository holds only
 
 - Windows 11, 64-bit
 - An NVIDIA graphics card with at least 8 GB of video memory
-- About 13 GB of free disk space, for the AI server and its models
+- About 27 GB of free disk space, for the AI server and its models
 
 ## Installing
 
@@ -14,7 +14,7 @@ Pre-release builds of VesperDraw for invited testers. This repository holds only
 2. Run it. The build isn't signed yet, so Windows SmartScreen may say it "protected your PC": click **More info**, then **Run anyway**.
 3. VesperDraw installs for your user only (no administrator rights needed) and opens. It's in the Start menu from then on.
 
-On first run, VesperDraw sets up its AI server (ComfyUI) from the Server panel: a download of about 13 GB, which only happens once.
+On first run, VesperDraw sets up its AI server (ComfyUI) from the Server panel: a download of about 27 GB, which only happens once.
 
 ## Updates
 
